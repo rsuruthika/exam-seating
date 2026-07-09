@@ -1,0 +1,13 @@
+[31mfailed to load config from C:\Users\R Suruthika\Downloads\Exam_Seat_Pro - Copy\Exam_Seat_Pro - Copy\Exam_Seat_Pro-main\vite.config.js[39m
+[31merror when starting dev server:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:420:11)
+    at Object.spawn (node:child_process:786:9)
+    at ensureServiceIsRunning (C:\Users\R Suruthika\Downloads\Exam_Seat_Pro - Copy\Exam_Seat_Pro - Copy\Exam_Seat_Pro-main\node_modules\esbuild\lib\main.js:1975:29)
+    at build (C:\Users\R Suruthika\Downloads\Exam_Seat_Pro - Copy\Exam_Seat_Pro - Copy\Exam_Seat_Pro-main\node_modules\esbuild\lib\main.js:1873:26)
+    at bundleConfigFile (file:///C:/Users/R%20Suruthika/Downloads/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro-main/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66845:24)
+    at loadConfigFromFile (file:///C:/Users/R%20Suruthika/Downloads/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro-main/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66815:27)
+    at resolveConfig (file:///C:/Users/R%20Suruthika/Downloads/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro-main/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66416:30)
+    at _createServer (file:///C:/Users/R%20Suruthika/Downloads/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro-main/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:63015:24)
+    at createServer (file:///C:/Users/R%20Suruthika/Downloads/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro-main/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:63012:10)
+    at CAC.<anonymous> (file:///C:/Users/R%20Suruthika/Downloads/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro%20-%20Copy/Exam_Seat_Pro-main/node_modules/vite/dist/node/cli.js:736:26)[39m

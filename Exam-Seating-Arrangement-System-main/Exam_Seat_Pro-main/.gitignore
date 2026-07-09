@@ -1,0 +1,38 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environment secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+*.env
+
+# Java
+target/
+*.class
+*.jar
+
+# H2 embedded database files (contain runtime data)
+*.mv.db
+*.trace.db
+examseat.db
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+backend/examseat.db.mv.db
+backend/*.mv.db
+backend/*.trace.db
