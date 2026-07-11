@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-const API_URL = '/api';
+const API_URL = import.meta.env.VITE_API_URL || '/api';
 
 export async function login(username, password) {
   const res = await fetch(`${API_URL}/auth/login`, {

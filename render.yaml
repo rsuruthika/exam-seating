@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: exam-seat-backend
+    env: java
+    region: oregon
+    plan: free
+    buildCommand: cd backend && ./mvnw -DskipTests package
+    startCommand: java -jar backend/target/backend-0.0.1-SNAPSHOT.jar
+    envVars:
+      - key: JAVA_VERSION
+        value: 17
+      - key: PORT
+        value: 10000
+
+  - type: web
+    name: exam-seat-frontend
+    env: static
+    region: oregon
+    plan: free
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        value: https://exam-seat-backend.onrender.com/api
